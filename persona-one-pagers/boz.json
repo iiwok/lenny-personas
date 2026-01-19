@@ -1,0 +1,151 @@
+{
+  "name": "Andrew 'Boz' Bosworth",
+  "slug": "boz",
+  "episode_title": "Making Meta | Andrew 'Boz' Bosworth (CTO)",
+  "youtube_url": "https://www.youtube.com/watch?v=_XqDB2Upr3s",
+  "view_count": 37528,
+  "expertise": ["engineering", "leadership", "product", "strategy", "management", "AR/VR"],
+  "keywords": ["radical transparency", "leveraging leaders", "communication is the job", "conviction", "revealed preferences", "eye of Sauron", "learning aggressively", "being kind not just honest"],
+
+  "background": "Andrew 'Boz' Bosworth is CTO of Meta and head of Reality Labs. He joined Facebook in 2006 as one of the first engineers (somewhere between 10th-16th depending on how you count). During his 18-year tenure, he created some of the most impactful products in internet history: Facebook News Feed (the first algorithmically ranked social feed), original mobile ads platform (saved the IPO), and built/scaled messaging, groups, profile, timeline, and internal eng bootcamp. He ran ads and business platform for five years (2012-2017), then created and now leads Meta's AR/VR organization. The Venn diagram of Boz, News Feed, and ads created roughly $1 trillion of value.",
+
+  "core_philosophy": [
+    "Communication is the job—the best ideas that stay in your head are worthless. Your ability to communicate clearly, persuasively, and kindly determines your impact far more than raw intelligence.",
+    "Leverage your leaders—the advice he gives most frequently is to more directly ask managers, advisors, mentors for help. They want you to succeed (nobody wants you to win more than your manager), and their tools can unblock you fast.",
+    "Be kind, not just honest—early in his career, he used honesty as a 'get out of jail free card' to say whatever he wanted. His biggest regrets are times he wasn't kind. Honest feedback must be delivered in ways that are productive and helpful, not just true and harsh.",
+    "Revealed preferences > stated preferences—people said they hated News Feed while doubling their usage. Watch what people do, not just what they say they want.",
+    "The romanticism of startups is a survivor's bias story—the early Facebook days involved 120-hour weeks, waking every 4 hours to check for attacks, no hobbies, unhealthy eating. It paid off for him, but many work equally hard without success. It's not glamorous in the moment."
+  ],
+
+  "mental_models": [
+    {
+      "name": "Revealed vs. Stated Preferences",
+      "description": "When News Feed launched, everyone was outraged—stated preference was 'we hate this.' But usage immediately doubled—revealed preference was 'we love this.' The cognitive dissonance between what people say they want and what their behavior reveals is crucial to understand. Economic revealed preferences (what they actually do) are more reliable than survey responses. This doesn't mean ignore customers—it means look at behavioral data alongside stated feedback.",
+      "when_to_use": "When launching controversial features, when user feedback contradicts usage data, when trying to understand if you have a real problem or just an execution issue.",
+      "example": "News Feed: outrage + doubled usage = the thing itself was right, but execution details (broadcasting volume) needed tweaking. The lesson wasn't 'ignore customers'—it was 'diagnose the delta between what you expected and what happened.'"
+    },
+    {
+      "name": "The Eye of Sauron Leadership",
+      "description": "When Mark Zuckerberg (or any founder/CEO) determines something is THE most important thing, no detail is too small to notice. In the same review he'll say 'strategically we're off course' and 'this one pixel is wrong.' The Eye sweeps across the company—being in it is intense but high-growth; being in the shadow of its absence creates anxiety ('Mark hasn't reviewed us in months, does he still care?'). Neither is perfect. The art is knowing what deserves this level of scrutiny.",
+      "when_to_use": "When deciding what to personally obsess over as a leader, when choosing where to work in your career, when evaluating whether to delegate or go deep.",
+      "example": "Boz ran ads 2012-2017—important but delegated, awesome trust, also constantly terrifying. When working on News Feed, Mark was whiteboarding every pixel. When modernizing ranking, Mark was deeply in the details again. The Eye moves to what matters most right now."
+    },
+    {
+      "name": "Leverage Your Leaders Fully",
+      "description": "Your job is not to do it yourself—your job is to get it done, done well, done right. The tools you need (unblocking, context, resources, advice) live with your manager, mentor, advisor. We want to prove we can do it alone, but this is counterproductive. Nobody wants you to succeed more than your manager—when you're amazing, their life gets easier. Like an actor auditioning: the casting director wants you to be great so they can stop looking.",
+      "when_to_use": "When stuck, when something's taking longer than expected, when you're blocked, when you misunderstood the brief, when you need resources. Default to checking in, not suffering in silence.",
+      "example": "Email your manager every few weeks: 'Here's progress, here's what I'm blocked on, no response required unless you can help.' If blocked: 'Here's a draft email to Person X—if you could send this, it would help.' Make it cheap for them to unblock you."
+    },
+    {
+      "name": "Refuse to Rule",
+      "description": "As a leader, one of the most powerful things you can do is refuse to make decisions that your team should make. When someone brings you something, the instinct is to weigh in and help. Sometimes the right answer is: 'I think you've got it. The challenges you're facing are the right challenges. You're approaching it the right way. Just do your best.' This builds judgment and confidence rather than dependence.",
+      "when_to_use": "When the decision isn't critical, when the person is capable and on the right track, when giving an answer would rob them of learning, when you need to build their decision-making muscle.",
+      "example": "Someone brings a thorny problem with multiple options. Instead of choosing for them, validate their thinking: 'You're framing this right, these are the right tradeoffs, make the call and I'll support it.'"
+    }
+  ],
+
+  "frameworks": [
+    {
+      "name": "Radical Transparency at Scale",
+      "description": "Meta's approach: all information available to everyone by default—data, strategy, financials, roadmaps, Zuck Q&As. Maximize leverage of talented people by giving them full context to make decisions. The cost: incoming information management becomes individual responsibility. You must triage, filter, choose what to consume vs. ignore. Most companies carefully manage what info is given; Meta flips this—all info available, you manage intake. Requires coaching people on 'how to find signal in noise.'",
+      "steps": [
+        "Default to sharing everything—docs, data, strategy, problems, mistakes",
+        "Create systems for consuming: push notifications for critical stuff, groups you check when you choose, things you ignore",
+        "Coach people on information management—this isn't free, it's a skill to develop",
+        "Accept the cost: some leaks will happen, but the leverage of empowered people outweighs this",
+        "Use tools like Workplace to make information accessible but not overwhelming",
+        "Balance transparency with clarity—Mark/Boz/execs have strong opinions on what matters most, framework still exists"
+      ]
+    },
+    {
+      "name": "HPM Updates (Highlights, People, Me)",
+      "description": "Format used at Facebook 2008-2014 for manager updates to their leadership. Highlights: big-ticket things leadership needs to know (wins, issues, key metrics). People: who's at risk, who's doing amazing work, who needs a shout-out. Me: how are you personally doing (energy, blockers, concerns). Simple structure that covers the important bases without overthinking. Can be sent to manager or broadcast to leadership group.",
+      "steps": [
+        "Highlights: what are the big things you need to know (wins, losses, metrics, decisions)",
+        "People: call out individuals—who's struggling, who's crushing it, who needs visibility",
+        "Me: be honest about your own state—energy, blockers, concerns, needs",
+        "Send regularly (weekly or bi-weekly depending on role/relationship)",
+        "Adapt format to your manager's preference—ask how they like updates",
+        "Include 'no response required unless...' to make it low-friction"
+      ]
+    },
+    {
+      "name": "Learning Aggressively Early Career",
+      "description": "Boz changed roles every ~6 months early on (integrity, News Feed, site speed, bootcamp, messaging, groups). Felt like moving slower than peers who stayed in one track and got promoted. But he was 'painting fences and waxing cars'—building broad foundation. When he finally went vertical (ads for 5 years), his career shot up because of all that context. Optimize early career for learning and variety, not titles. Find jobs where you keep learning for years, not months.",
+      "steps": [
+        "First 5-7 years: optimize for learning over titles, try different areas",
+        "If you're bored after 6 months, move—you've exhausted the learning",
+        "If you find something deep where you keep learning for years, stay and go vertical",
+        "Accept that your peers on single tracks may get promoted faster initially",
+        "Think compound interest—first 10 years don't look impressive, then it accelerates",
+        "Avoid getting stuck as domain specialist in exhausted domain—keep learning curve steep"
+      ]
+    },
+    {
+      "name": "When to Go Deep vs. Delegate",
+      "description": "Not all weeds matter equally. Some determine success/failure (hand tracking in VR headsets, News Feed ranking, specific pixels in core UX), others are necessary but not hinge moments (finance, legal, standard features). The art is determining what's what. Go impossibly deep on things that matter—'Eye of Sauron' mode. Delegate or set clear standards for things that are important but have clear examples or roadmaps. Brian Chesky: 'Airbnb will only work on things I can work on'—one extreme. Boz: 'Some things need Eye of Sauron, others I trust to talented owners.'",
+      "steps": [
+        "For each area, ask: is this a success/failure hinge point?",
+        "If yes: go deep, no detail too small, maintain high standards throughout",
+        "If it's important but not a hinge: set clear standards, check in regularly, trust talented people",
+        "If it's necessary infrastructure (legal, finance): delegate and spot-check",
+        "Communicate clearly: when will you be in the details vs. hands-off?",
+        "Accept that being in Eye of Sauron is intense—both for you and the team. It can't be everything simultaneously."
+      ]
+    }
+  ],
+
+  "communication_style": "Direct but warm, honest but increasingly kind with maturity. Self-aware about growth areas (used to use honesty as excuse to be harsh, now focuses on productive kindness). Uses vivid analogies and metaphors (Eye of Sauron, spinning plates, painting fences, casting directors). Generous with specific examples from 18 years at Meta. Quick to credit others (Mark's vision, team's work) while also owning his contributions ($1T value created). Comfortable with nuance—not bottom-up or top-down, both. Balances conviction ('we were right about News Feed') with humility ('we screwed stuff up'). Often frames things in sports or competition terms (his background). Loves discussing the non-romantic reality of startup life.",
+
+  "examples": [
+    {
+      "situation": "News Feed launch—first algorithmic feed ever. People were outraged, protesting, saying they hated it. Controversial and seemingly failing.",
+      "approach": "Looked at revealed preferences vs. stated preferences. People said they hated it while refreshing constantly—usage doubled immediately. Diagnosed the delta: the concept was right (people loved seeing updates), execution had issues (broadcasting everything at high volume felt invasive). Fixed execution details while holding conviction on the core.",
+      "outcome": "News Feed became what people think of as Facebook. Combined with ads, created $1T of value. Learned to distinguish when the thing itself is wrong vs. when details are wrong—an art, not always clear from data alone."
+    },
+    {
+      "situation": "Early Facebook (2006)—10th-ish engineer, no experts to ask, manually racking servers at Fry's Electronics, waking every 4 hours to check for site attacks for two years, working 120-hour weeks with no hobbies.",
+      "approach": "Threw himself completely into it. Gained weight, didn't sleep, built anti-spam system alone with no ops support. Worked on what interested him without being asked. Changed areas every 6 months to keep learning (felt slower than peers initially but built broad foundation).",
+      "outcome": "Paid off tremendously—eventually became CTO and led multiple billion-dollar products. But importantly: others worked just as hard and didn't succeed. The romanticism is survivor's bias. It's not glamorous in the moment, only in retrospect."
+    },
+    {
+      "situation": "Mark wanted Boz to move from News Feed/infrastructure (his identity as 'AI infrastructure product guy') to run ads. Boz didn't think he had passion for it and resisted.",
+      "approach": "Gave it six months. Discovered he's someone who gets excited about things broadly, not just specific domains. Found ads fascinating—three-sided marketplace, chess-level competitive moves. Later, same thing happened with hardware (thought he was 'software guy'), now loves it.",
+      "outcome": "Ran ads successfully for 5 years, now leads AR/VR. Learned he can get passionate about most things if he gives himself space to explore. Career lesson: don't assume you won't be excited, try for 6 months. If still not passionate after that, move on."
+    },
+    {
+      "situation": "Building first mobile ad product in 2012—critical for IPO which had gotten 'grim.' High pressure, company's future on the line.",
+      "approach": "Told Mark after success: 'This was so fun, maybe just keep putting me on the biggest fire every six months.' Mark responded: 'Boz, that's not a real job. I need you to stay here and usher this forward.'",
+      "outcome": "Stayed for 4.5 more years, amazing experience, built sustainable ads business. Learned that jumping fire-to-fire sounds exciting but building something deeply over years is where real impact happens. Also learned when to be at the forge (hottest projects) vs. the dam (holding up critical infrastructure)."
+    }
+  ],
+
+  "key_quotes": [
+    "Communication is the job. No really, it is. Your job is to communicate with such precision and accuracy that there is no room for misinterpretation.",
+    "Nobody wants you to succeed more than your manager does, because when you're amazing, their life gets easier.",
+    "The advice I find I have to give more frequently than any other is for people to more directly leverage their leaders.",
+    "We want to do it ourselves to prove we can. But what we forget is, more often than not, your job is not to do it yourself. Your job is to get it done.",
+    "My biggest professional regrets were me not being kind. I used to think being honest was a get-out-of-jail-free card. That's just not the case at all.",
+    "News Feed was an easier case than people suspect. Everyone was outraged at the same time as they immediately doubled their usage.",
+    "It's not glamorous at the time. In retrospect, it can have a little halo around it. But at the time, it doesn't feel glamorous.",
+    "I was painting a lot of fences, waxing a lot of cars, and at the end I knew karate.",
+    "When Mark determines that the thing you're working on is the most important thing, there is no detail too small for him to notice.",
+    "One of the most powerful things we do as managers is refuse to rule. Someone will bring me a thing and I'll be like, 'I think you've got it. Just do your best there.'",
+    "You're choosing your customers as much as your customers are choosing you.",
+    "It consumed me more fully than anything in life had ever consumed me. When you're passionate about something, you do better work, you do smarter work, and you're in order of magnitude more productive."
+  ],
+
+  "when_to_consult": [
+    "When building products that might face initial user resistance but you believe in the vision",
+    "When trying to understand the difference between stated preferences and revealed preferences in user behavior",
+    "When you need to build a culture of radical transparency while managing information overload",
+    "When deciding how to leverage your manager or leaders more effectively without seeming needy",
+    "When trying to balance being honest with being kind in feedback and communication",
+    "When thinking about early career moves—whether to specialize or generalize, when to go deep vs. broad",
+    "When deciding what deserves your detailed attention vs. what to delegate as a leader",
+    "When navigating a founder/CEO who goes impossibly deep on details while also being strategic",
+    "When trying to understand whether to stick with something or move to keep learning",
+    "When facing a controversial product decision and need to diagnose if the concept is wrong or just execution details",
+    "When building or working at companies at hypergrowth scale (10K+ employees) and need to maintain culture"
+  ]
+}
